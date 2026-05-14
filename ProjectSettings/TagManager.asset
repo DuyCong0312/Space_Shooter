@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ship
+  - Bullet
+  - Buff
+  - EnemyShip
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ship
+  - Bullet
+  - Buff
+  - EnemyShip
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BG
+    uniqueID: 3908739527
+    locked: 0
+  - name: Object
+    uniqueID: 1374470719
+    locked: 0
+  - name: Ship
+    uniqueID: 3672133259
+    locked: 0
+  m_RenderingLayers:
+  - Default
